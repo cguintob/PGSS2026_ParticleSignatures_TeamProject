@@ -42,7 +42,7 @@
 using namespace std;
 using std::vector;
 
-void HiggsDiscovery() {
+void ParticleSignatures() {
   
   TH1::SetDefaultSumw2(kTRUE);
   gStyle->SetOptStat(0);
