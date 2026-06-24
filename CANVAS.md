@@ -16,12 +16,12 @@ Contacts: cguintob@andrew.cmu.edu, rokas@cmu.edu
 ***
 ## SCHEDULE
 ### **Week 1**
-#### __Monday, June 22__
+#### _Monday, June 22_
 Team Project Assembly<br>
 Slideshow (.pptx): [PGSS\_2026\_Particle\_Signatures\_Team\_Project.pptx](<https://canvas.cmu.edu/courses/54027/files/14508474?wrap=1> "PGSS_2026_Particle_Signatures_Team_Project-3.pptx")<br>
 Slideshow (.pdf): [PGSS\_2026\_Particle\_Signatures\_Team\_Project.pdf](<https://canvas.cmu.edu/courses/54027/files/14508475?wrap=1> "PGSS_2026_Particle_Signatures_Team_Project-2.pdf")
 
-#### __Thursday, June 25__
+#### _Thursday, June 25_
 Brief Overview of Project and Background Research<br>
 Introductory Slideshow (.pptx):<br>
 Introductory Slideshow (.pdf):
