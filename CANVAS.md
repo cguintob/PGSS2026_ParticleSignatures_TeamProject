@@ -1,4 +1,5 @@
 ***
+***
 ## COURSE INFORMATION
 Instructors: Christian Guinto-Brody, Rokas Veitas<br>
 TA: Rafael Quinodoz<br>
@@ -6,19 +7,21 @@ Location: DH A301D<br>
 Time: MH, 2:30pm – 5:30pm<br>
 Contacts: cguintob@andrew.cmu.edu, rokas@cmu.edu
 ***
+***
 ## USEFUL LINKS
 [Course GitHub](https://github.com/cguintob/PGSS2026_ParticleSignatures_TeamProject)<br>
 [CMS OpenData](https://opendata.cern.ch/)<br>
 [iSpy](https://opendata.cern.ch/visualise/events/cms)
 ***
+***
 ## SCHEDULE
-### Week 1
-#### Monday, June 22
+### **Week 1**
+#### __Monday, June 22__
 Team Project Assembly<br>
 Slideshow (.pptx): [PGSS\_2026\_Particle\_Signatures\_Team\_Project.pptx](<https://canvas.cmu.edu/courses/54027/files/14508474?wrap=1> "PGSS_2026_Particle_Signatures_Team_Project-3.pptx")<br>
 Slideshow (.pdf): [PGSS\_2026\_Particle\_Signatures\_Team\_Project.pdf](<https://canvas.cmu.edu/courses/54027/files/14508475?wrap=1> "PGSS_2026_Particle_Signatures_Team_Project-2.pdf")
 
-#### Thursday, June 25
+#### __Thursday, June 25__
 Brief Overview of Project and Background Research<br>
 Introductory Slideshow (.pptx):<br>
 Introductory Slideshow (.pdf):
@@ -56,3 +59,13 @@ Sources for Background Research
     - [Subatmoic Particles: Gauge Bosons](<https://www.icr.org/article/9586>)
     - ["Electroweak Model and Constraints on New Physics"](<https://pdg.lbl.gov/2026/reviews/rpp2026-rev-standard-model.pdf>)
     - [Particle Data Group](<https://pdg.lbl.gov/>)
+***
+### Week 2
+#### Monday, June 29
+
+#### Thursday, July 2
+***
+### Week 3
+#### Monday, July 6
+
+#### Thursday, July 
