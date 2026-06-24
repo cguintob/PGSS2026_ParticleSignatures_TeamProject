@@ -12,21 +12,24 @@ Contacts: cguintob@andrew.cmu.edu, rokas@cmu.edu
 [Course GitHub](https://github.com/cguintob/PGSS2026_ParticleSignatures_TeamProject)<br>
 [CMS OpenData](https://opendata.cern.ch/)<br>
 [iSpy](https://opendata.cern.ch/visualise/events/cms)
+[Linux Cheatsheet](https://www.geeksforgeeks.org/linux-unix/basic-linux-commands/)
+[Git Cheatsheet](https://education.github.com/git-cheat-sheet-education.pdf)
+[ROOT Manual](https://root.cern/manual/)
 ***
 ***
 ## SCHEDULE
-### **Week 1**
-#### _Monday, June 22_
+### Week 1
+#### Monday, June 22
 Team Project Assembly<br>
 Slideshow (.pptx): [PGSS\_2026\_Particle\_Signatures\_Team\_Project.pptx](<https://canvas.cmu.edu/courses/54027/files/14508474?wrap=1> "PGSS_2026_Particle_Signatures_Team_Project-3.pptx")<br>
 Slideshow (.pdf): [PGSS\_2026\_Particle\_Signatures\_Team\_Project.pdf](<https://canvas.cmu.edu/courses/54027/files/14508475?wrap=1> "PGSS_2026_Particle_Signatures_Team_Project-2.pdf")
 
-#### _Thursday, June 25_
+#### Thursday, June 25
 Brief Overview of Project and Background Research<br>
 Introductory Slideshow (.pptx):<br>
 Introductory Slideshow (.pdf):
 
-Sources for Background Research
+Sources for Background Research, Part 1
 - Higgs Potential
     - ["Exploring the Higgs Potential at ATLAS"](<https://cerncourier.com/a/exploring-the-higgs-potential-at-atlas/>)
     - [Wikipedia: Higgs Mechanism](<https://en.wikipedia.org/wiki/Higgs_mechanism>)
@@ -62,10 +65,81 @@ Sources for Background Research
 ***
 ### Week 2
 #### Monday, June 29
+More Background Research and Exploring iSpy Program
+
+Sources for Background Research, Part 2
+- How CMS Detects Particles
+    - [CMS Experiment for CERN Guides](https://cds.cern.ch/record/2629323/files/CMSdocumentforGuides.pdf)
+    - [Introduction to Jet Tagging](https://arxiv.org/pdf/1902.08570)
+    - ["How CMS Detects Particles"](https://cms.cern/news/how-cms-detects-particles)
+    - ["Performance of the CMS Electromagnetic Calorimeter in pp Collisions at √s = 13 TeV"](https://arxiv.org/pdf/2403.15518)
+    - [Particle Physics Playground: CMS Experiment](https://sites.google.com/siena.edu/particle-physics-playground/cms-introduction)
+    - [CMS OpenData Workshop: CMS Detector](https://cms-opendata-workshop.github.io/workshop2024-lesson-cms-detector/01-introduction.html)
+    - "Review of the Performance of the CMS Hadron Calorimeter"
+    - ["Operation and Performance of the CMS Tracker"](https://arxiv.org/pdf/1402.0675)
+    - ["The Present and Future of the CMS Muon System"](https://cds.cern.ch/record/2950628/files/CR2025_276.pdf)
+- Events and Objects in CMS Analysis
+    - [Particle Events](https://www.symmetrymagazine.org/article/junejuly-2007/particle-event?language_content_entity=und)
+    - ["Guide to the CMS Trigger System"](https://opendata.cern.ch/docs/cms-guide-trigger-system)
+    - [Analyzing CMS Physics Objects](https://cms-opendata-workshop.github.io/workshop-lesson-objects/aio/index.html)
+    - [Blinding and Unblinding Analyses](https://cms.cern/physics/cms-higgs-search/blinding-and-unblinding-analyses)
+- Higgs Decays
+    - ["Life of the Higgs Boson"](https://cms.cern/news/life-higgs-boson)
+    - ["Decays of the Standard Model Higgs"](https://profmattstrassler.com/articles-and-posts/the-higgs-particle/the-standard-model-higgs/decays-of-the-standard-model-higgs/)
+    - [Higgs Self-Coupling](https://www.particlebites.com/?cat=26)
+    - [Wikipedia: Resonances](https://en.wikipedia.org/wiki/Resonance_%28particle_physics%29)
+    - [More about Resonances](https://webhome.phy.duke.edu/~kolena/modern/dudley.html)
+- Cross Sections
+    - [Wikipedia: Cross Sections](https://webhome.phy.duke.edu/~kolena/modern/dudley.html)
+    - ["What Do We Mean by 'Cross Section'?"](https://cms.cern/news/what-do-we-mean-cross-section-particle-physics)
+    - [Cross Section and Luminosity](https://cds.cern.ch/record/2800578/files/Cross%20Section%20and%20Luminosity%20Physics%20Cheat%20Sheet.pdf)
+    - [Lecture on Cross Section](https://www.ippp.dur.ac.uk/~krauss/Lectures/IntroToParticlePhysics/2010/Lecture4.pdf)
+
+Visualization Software: [iSpy](https://opendata.cern.ch/visualise/events/cms)
 
 #### Thursday, July 2
+Introduction to More Advanced Computing<br>
+Linux and Git/GitHub Slides (.pptx):<br>
+Linux and Git/GitHub Slides (.pdf):
+
+References, Part 1
+- Linux
+    - [Introduction to the Command Line](https://www.freecodecamp.org/news/command-line-for-beginners/)
+    - [Basic Linux Commands](https://www.geeksforgeeks.org/linux-unix/basic-linux-commands/)
+- Git/GitHub
+    - [Basic Git Commands](https://education.github.com/git-cheat-sheet-education.pdf)
+    - [Glossary of Git Commands](https://www.atlassian.com/git/glossary#commands)
+    - [Introduction to GitHub](https://docs.github.com/en/get-started/start-your-journey/hello-world)
+
+Instructions for Setting Up Docker on Mac:<br>
+Instructions for Setting Up Docker on Windows:<br>
+
+Instructions for Setting Up EDAnalyzer: 
+
+References, Part 2
+- Docker
+    - [Introduction to Docker](https://docker-curriculum.com/)
+    - [Docker and CMS](https://opendata.cern.ch/docs/cms-guide-docker)
+- CMSSW
+    - [Overview of CMSSW](https://cms-sw.github.io/)
+    - [Introduction of CMSSW](https://cms-opendata-workshop.github.io/workshop2023-lesson-cmssw/index.html)
+- ROOT
+    - [Introduction to ROOT](https://root.cern/primer/)
+    - [C++ and ROOT](https://cms-opendata-workshop.github.io/workshop2021-lesson-preexercise-cpp-and-root/)
+    - [ROOT Documentation](https://root.cern/doc/master/)
+
 ***
 ### Week 3
 #### Monday, July 6
 
-#### Thursday, July 
+#### Thursday, July 9
+
+***
+### Week 4
+#### Monday, July 13
+
+#### Thursday, July 16
+
+***
+### Week 5
+Symposium Preparation
