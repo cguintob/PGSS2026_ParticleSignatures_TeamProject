@@ -75,7 +75,7 @@ Sources for Background Research, Part 2
     - ["Performance of the CMS Electromagnetic Calorimeter in pp Collisions at √s = 13 TeV"](https://arxiv.org/pdf/2403.15518)
     - [Particle Physics Playground: CMS Experiment](https://sites.google.com/siena.edu/particle-physics-playground/cms-introduction)
     - [CMS OpenData Workshop: CMS Detector](https://cms-opendata-workshop.github.io/workshop2024-lesson-cms-detector/01-introduction.html)
-    - "Review of the Performance of the CMS Hadron Calorimeter"
+    - ["Review of the Performance of the CMS Hadron Calorimeter"](<https://canvas.cmu.edu/courses/54027/files/14510537?wrap=1> "particles-09-00001-1.pdf")
     - ["Operation and Performance of the CMS Tracker"](https://arxiv.org/pdf/1402.0675)
     - ["The Present and Future of the CMS Muon System"](https://cds.cern.ch/record/2950628/files/CR2025_276.pdf)
 - Events and Objects in CMS Analysis
@@ -131,12 +131,17 @@ References, Part 2
 ***
 ### Week 3
 #### Monday, July 6
+Become familiar with CMSSW and cmsRun
+
+[List of Datasets for Processing](https://opendata.cern.ch/record/5500/files/List_indexfile.txt)
 
 #### Thursday, July 9
+Begin writing macro
 
 ***
 ### Week 4
 #### Monday, July 13
+Finish writing macro
 
 #### Thursday, July 16
 
