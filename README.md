@@ -1,4 +1,2 @@
 # OVERVIEW
 This is a team project for the Pennsylvania Governor's School for the Sciences ([PGSS](https://sciences.pa-gov-schools.org/)). Students will learn background and techniques in experimental high-energy physics, namely surrounding the physics and discovery of the Higgs boson using the CMS experiment at CERN.
-
-This project is based on [this](https://opendata.cern.ch/record/5500) from CMS OpenData and uses resources such as [Particle Physics Playground](https://sites.google.com/siena.edu/particle-physics-playground/home), [ROOT tutorials](https://root.cern/doc/master/group__Tutorials.html), and various CMS workshops (e.g. [introductions to Docker](https://awesome-workshop.github.io/intro-to-docker/), [using ROOT with C++](https://cms-opendata-workshop.github.io/workshop2022-lesson-cpp-root-python/index.html)).
