@@ -47,8 +47,8 @@ make sure the appropriate JSON file is used, and put the file here.'''
 import FWCore.Utilities.FileUtils as FileUtils
 
 file_index = ""
-files2012data = FileUtils.loadListFromFile(file_index)
-process.source = cms.Source("PoolSource", fileNames = cms.untracked.vstring(*files2012data))
+files_data = FileUtils.loadListFromFile(file_index)
+process.source = cms.Source("PoolSource", fileNames = cms.untracked.vstring(*files_data))
 
 # ===========================================================================
 # ===========================================================================
