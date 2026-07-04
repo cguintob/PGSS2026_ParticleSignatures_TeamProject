@@ -31,8 +31,7 @@ process.maxEvents = cms.untracked.PSet(input = cms.untracked.int32(max_no_events
 
 '''Now, we define what files we want to use for our analysis. The files are
 contained within a "file index." Each dataset contains at least one file
-index with files to be used (see Canvas). Choose the one you want to use,
-make sure the appropriate JSON file is used, and put the file here.'''
+index with files to be used (see Canvas). Choose the one you want to use.'''
 import FWCore.Utilities.FileUtils as FileUtils
 
 file_index = ""
