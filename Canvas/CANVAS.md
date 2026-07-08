@@ -117,7 +117,7 @@ References, Part 1
 Instructions for Setting Up Docker on Mac: [Setting Up Docker on Mac.pdf](</courses/54027/files/14515205?wrap=1> "Setting Up Docker on Mac-1.pdf")<br>
 Instructions for Setting Up Docker on Windows: [Setting Up Docker on Windows.pdf](</courses/54027/files/14515206?wrap=1> "Setting Up Docker on Windows-1.pdf")
 
-Instructions for Setting Up EDAnalyzer: [Setting Up EDAnalyzer.pdf](</courses/54027/files/14515207?wrap=1> "Setting Up EDAnalyzer.pdf")
+Instructions for Setting Up EDAnalyzer: [Setting Up EDAnalyzer.pdf](</courses/54027/files/14526734?wrap=1> "Setting Up EDAnalyzer-1.pdf")
 
 Chromebook Specific Instructions
 - [Install Git on Chromebook](https://www.reddit.com/r/chromeos/comments/1k0fmzf/how_do_you_install_git_on_a_chromebook/)<br>
