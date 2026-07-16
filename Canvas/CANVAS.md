@@ -11,7 +11,7 @@ Contacts: cguintob@andrew.cmu.edu, rokas@cmu.edu, rquinodo@andrew.cmu.edu
 ## USEFUL LINKS
 [Course GitHub](https://github.com/cguintob/PGSS2026_ParticleSignatures_TeamProject)<br>
 [CMS OpenData](https://opendata.cern.ch/)<br>
-[iSpy](https://opendata.cern.ch/visualise/events/cms)<br>
+[iSpy](https://ispy-webgl.web.cern.ch/)<br>
 [Linux Cheatsheet](https://www.geeksforgeeks.org/linux-unix/basic-linux-commands/)<br>
 [Git Cheatsheet](https://education.github.com/git-cheat-sheet-education.pdf)<br>
 [ROOT Manual](https://root.cern/manual/)
@@ -99,8 +99,6 @@ Visualization Software: [iSpy](https://opendata.cern.ch/visualise/events/cms)
 
 #### Thursday, July 2
 Introduction to More Advanced Computing<br>
-Linux and Git/GitHub Slides (.pptx):<br>
-Linux and Git/GitHub Slides (.pdf):
 
 References, Part 1
 - Linux
@@ -110,11 +108,18 @@ References, Part 1
     - [Basic Git Commands](https://education.github.com/git-cheat-sheet-education.pdf)
     - [Glossary of Git Commands](https://www.atlassian.com/git/glossary#commands)
     - [Introduction to GitHub](https://docs.github.com/en/get-started/start-your-journey/hello-world)
+- SSH Keys
+    - [Generating SSH Keys](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)<br>
+    - [Adding SSH Keys to GitHub](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account)
 
-Instructions for Setting Up Docker on Mac:<br>
-Instructions for Setting Up Docker on Windows:<br>
+Instructions for Setting Up Docker on Mac: [Setting Up Docker on Mac.pdf](</courses/54027/files/14515205?wrap=1> "Setting Up Docker on Mac-1.pdf")<br>
+Instructions for Setting Up Docker on Windows: [Setting Up Docker on Windows.pdf](</courses/54027/files/14515206?wrap=1> "Setting Up Docker on Windows-1.pdf")
 
-Instructions for Setting Up EDAnalyzer: 
+Instructions for Setting Up EDAnalyzer: [Setting Up EDAnalyzer.pdf](</courses/54027/files/14526734?wrap=1> "Setting Up EDAnalyzer-1.pdf")
+
+Chromebook Specific Instructions
+- [Install Git on Chromebook](https://www.reddit.com/r/chromeos/comments/1k0fmzf/how_do_you_install_git_on_a_chromebook/)<br>
+- [Set Up Linux on Chromebook](https://support.google.com/chromebook/answer/9145439?hl=en)
 
 References, Part 2
 - Docker
@@ -132,6 +137,8 @@ References, Part 2
 ### Week 3
 #### Monday, July 6
 Become familiar with CMSSW and cmsRun
+
+[Generating ROOT Files](</courses/54027/files/14529406?wrap=1> "Generating ROOT Files-1.pdf")
 
 [List of Datasets for Processing](https://opendata.cern.ch/record/5500/files/List_indexfile.txt)
 

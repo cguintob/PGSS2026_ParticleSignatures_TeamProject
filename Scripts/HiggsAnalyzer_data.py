@@ -23,7 +23,7 @@ process.options = cms.untracked.PSet( wantSummary = cms.untracked.bool(True) )
 '''Modify the maximum number of events to be processed here! In a true run, all
 events would be processed (max_no_events = -1), but for the purposes of this
 exercise, we will run a smaller subset of events.'''
-max_no_events = 
+max_no_events = 9000
 process.maxEvents = cms.untracked.PSet(input = cms.untracked.int32(max_no_events))
 
 # ===========================================================================
@@ -32,7 +32,7 @@ process.maxEvents = cms.untracked.PSet(input = cms.untracked.int32(max_no_events
 '''We need to apply a JSON file that contains collision information. For each
 year, there is a new JSON file. Place the appropriate one here! Make sure to
 include the directory path of the file.'''
-goodJSON = 
+goodJSON = "/code/CMSSW_5_3_32/src/Demo/DemoAnalyzer/datasets/Cert_160404-180252_7TeV_ReRecoNov08_Collisions11_JSON.txt"
 
 # These are the luminosities, contained in the JSON file.
 myLumis = LumiList.LumiList(filename = goodJSON).getCMSSWString().split(",")
@@ -46,9 +46,9 @@ index with files to be used (see Canvas). Choose the one you want to use,
 make sure the appropriate JSON file is used, and put the file here.'''
 import FWCore.Utilities.FileUtils as FileUtils
 
-file_index = ""
-files2012data = FileUtils.loadListFromFile(file_index)
-process.source = cms.Source("PoolSource", fileNames = cms.untracked.vstring(*files2012data))
+file_index = "/code/CMSSW_5_3_32/src/Demo/DemoAnalyzer/datasets/CMS_Run2011A_DoubleMu_AOD_12Oct2013-v1_10000_file_index.txt"
+files_data = FileUtils.loadListFromFile(file_index)
+process.source = cms.Source("PoolSource", fileNames = cms.untracked.vstring(*files_data))
 
 # ===========================================================================
 # ===========================================================================
@@ -73,7 +73,7 @@ process.demo = cms.EDAnalyzer("HiggsDemoAnalyzer")
 
 '''This is where the file will be saved once the analysis is complete. Name the
 file something that corresponds to the dataset used.'''
-file_output = ""
+file_output = "CMS_Run2011A_DoubleMu_AOD_12Oct2013-v1_10000_file_output.root"
 process.TFileService = cms.Service("TFileService", fileName = cms.string(file_output))
 
 process.p = cms.Path(process.demo)
