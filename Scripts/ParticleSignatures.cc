@@ -107,3 +107,105 @@ void ParticleSignatures() {
   /* -------------------------------------------------------
      ------------------- PLACE CODE HERE -------------------
      ------------------------------------------------------- */
+
+  string infile_ZZ4e11 = "ZZ4e11.root";
+  TFile *file = new TFile(infile_ZZ4e11.c_str());
+  TH1D *hist_ZZ4e11 = (TH1D*)file->Get("demo/mass4e_8TeV_low")->Clone();
+  hist_ZZ4e11->Scale((lumi_11 * xsec_ZZ4_11 * sf_ZZ) / nevt_ZZ4e_11);
+
+  string infile_ZZ4e12 = "ZZ4e12.root";
+  TFile *file = new TFile(infile_ZZ4e12.c_str());
+  TH1D *hist_ZZ4e12 = (TH1D*)file->Get("demo/mass4e_8TeV_low")->Clone();
+  hist_ZZ4e12->Scale((lumi_12 * xsec_ZZ4_12 * sf_ZZ) / nevt_ZZ4e_12);
+
+  string infile_ZZ4mu11 = "ZZ4mu11.root";
+  TFile *file = new TFile(infile_ZZ4mu11.c_str());
+  TH1D *hist_ZZ4mu11 = (TH1D*)file->Get("demo/mass4mu_8TeV_low")->Clone();
+  hist_ZZ4mu11->Scale((lumi_11 * xsec_ZZ4_11 * sf_ZZ) / nevt_ZZ4mu_11);
+
+  string infile_ZZ4mu12 = "ZZ4mu12.root";
+  TFile *file = new TFile(infile_ZZ4mu12.c_str());
+  TH1D *hist_ZZ4mu12 = (TH1D*)file->Get("demo/mass4mu_8TeV_low")->Clone();
+  hist_ZZ4mu12->Scale((lumi_12 * xsec_ZZ4_12 * sf_ZZ) / nevt_ZZ4mu_12);
+
+  string infile_ZZ2mu2e11 = "ZZ2mu2e11.root";
+  TFile *file = new TFile(infile_ZZ2mu2e11.c_str());
+  TH1D *hist_ZZ2mu2e11 = (TH1D*)file->Get("demo/mass2mu2e_8TeV_low")->Clone();
+  hist_ZZ2mu2e11->Scale((lumi_11 * xsec_ZZ2mu2e_11 * sf_ZZ) / nevt_ZZ2mu2e_11);
+
+  string infile_ZZ2mu2e12 = "ZZ2mu2e12.root";
+  TFile *file = new TFile(infile_ZZ2mu2e12.c_str());
+  TH1D *hist_ZZ2mu2e12 = (TH1D*)file->Get("demo/mass2mu2e_8TeV_low")->Clone();
+  hist_ZZ2mu2e12->Scale((lumi_12 * xsec_ZZ2mu2e_12 * sf_ZZ) / nevt_ZZ2mu2e_12);
+
+  /*
+  string infile_HZZ11 = "HZZ11.root";
+  TFile *file = new TFile(infile_HZZ11.c_str());
+  TH1D *hist_HZZ11 = (TH1D*)file->Get("demo/massH_8TeV_low")->Clone();
+  hist_HZZ11->Scale((lumi_11 * xsec_HZZ_11 * sf_ZZ) / nevt_HZZ_11);
+
+  string infile_HZZ12 = "HZZ12.root";
+  TFile *file = new TFile(infile_HZZ12.c_str());
+  TH1D *hist_HZZ12 = (TH1D*)file->Get("demo/massH_8TeV_low")->Clone();
+  hist_HZZ12->Scale((lumi_12 * xsec_HZZ_12 * sf_ZZ) / nevt_HZZ_12);
+  */
+
+  string infile_doublee11 = "DoubleE11.root";
+  TFile *file = new TFile(infile_doublee11.c_str());
+  TH1D *hist_ZZ2xe11 = (TH1D*)file->Get("demo/mass4e_8TeV_low")->Clone();
+  // hist_ZZ2xe11);
+  
+  string infile_doublee12 = "DoubleE12.root";
+  TFile *file = new TFile(infile_doublee12.c_str());
+  TH1D *hist_ZZ2xe12 = (TH1D*)file->Get("demo/mass4e_8TeV_low")->Clone();
+  // hist_ZZ2xe12);
+
+  string infile_doublemu11 = "DoubleMu11.root";
+  TFile *file = new TFile(infile_doublemu11.c_str());
+  TH1D *hist_ZZ2xmu11 = (TH1D*)file->Get("demo/mass4mu_8TeV_low")->Clone();
+  // hist_ZZ2xmu11);
+
+  string infile_doublemu12 = "DoubleMu12.root";
+  TFile *file = new TFile(infile_doublemu12.c_str());
+  TH1D *hist_ZZ2xmu12 = (TH1D*)file->Get("demo/mass4mu_8TeV_low")->Clone();
+  // hist_ZZ2xmu12);
+
+
+
+
+  TH1D *hist_ZZ4e = (TH1D*)hist_ZZ4e11->Clone();
+  hist_ZZ4e->Add(hist_ZZ4e12);
+  hist_ZZ4e->Add(hist_ZZ2xe11);
+  hist_ZZ4e->Add(hist_ZZ2xe12);
+
+  TH1D *hist_ZZ4mu = (TH1D*)hist_ZZ4mu11->Clone();
+  hist_ZZ4mu->Add(hist_ZZ4mu12);
+  hist_ZZ4mu->Add(hist_ZZ2xmu11);
+  hist_ZZ4mu->Add(hist_ZZ2xmu12);
+
+  TH1D *hist_ZZ2mu2e = (TH1D*)hist_ZZ2mu2e11->Clone();
+  hist_ZZ2mu2e->Add(hist_ZZ2mu2e12);
+
+  /*
+  TH1D *hist_HZZ = (TH1D*)hist_HZZ11->Clone();
+  hist_HZZ->Add(hist_HZZ12);
+  */
+
+  hist_ZZ4e->Add(hist_ZZ4mu);
+  hist_ZZ4e->Add(hist_ZZ2mu2e);
+  // hist_HZZ->Add(hist_HZZ);
+
+  //  TCanvas *c1 = new TCanvas();
+  //hist_ZZ4e ->Draw();
+
+  // TCanvas *c2 = new TCanvas();
+  // hist_ZZ4mu ->Draw();
+
+  // TCanvas *c3 = new TCanvas();
+  // hist_ZZ2mu2e ->Draw();
+  /*
+  TCanvas *c4 = new TCanvas();
+  hist_HZ ->Draw();
+  */
+  /* Plotting Histograms */
+}
