@@ -99,8 +99,6 @@ Visualization Software: [iSpy](https://opendata.cern.ch/visualise/events/cms)
 
 #### Thursday, July 2
 Introduction to More Advanced Computing<br>
-Linux and Git/GitHub Slides (.pptx):<br>
-Linux and Git/GitHub Slides (.pdf):
 
 References, Part 1
 - Linux
@@ -139,6 +137,8 @@ References, Part 2
 ### Week 3
 #### Monday, July 6
 Become familiar with CMSSW and cmsRun
+
+[Generating ROOT Files](</courses/54027/files/14529406?wrap=1> "Generating ROOT Files-1.pdf")
 
 [List of Datasets for Processing](https://opendata.cern.ch/record/5500/files/List_indexfile.txt)
 
