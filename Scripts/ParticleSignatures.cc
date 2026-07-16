@@ -102,8 +102,15 @@ void ParticleSignatures() {
   
   // Maximum on the y-axis
   Double_t yMax = 30.0;
+}
 
-  
-  /* -------------------------------------------------------
-     ------------------- PLACE CODE HERE -------------------
-     ------------------------------------------------------- */
+string infile_DoubleMu12 = "DoubleMu12.root";
+TFile *file = new TFile(infile_DoubleMu12.c_str());
+TH1D *hist_DoubleMu12 = (TH1D*)infile_DoubleMu12->Get("demo/mass4mu_8TeV_low")->Clone();
+
+string infile_DoubleMu11 = "DoubleMu11.root";
+TFile *file = new TFile(infile_DoubleMu11.c_str());
+TH1D *hist_DoubleMu11 = (TH1D*)infile_DoubleMu11->Get("demo/mass4mu_8TeV_low")->Clone();
+
+TH1D *hist_DoubleMu = (TH1D*)hist_DoubleMu12->Clone();
+hist_DoubleMu->Add(hist_DoubleMu11);
