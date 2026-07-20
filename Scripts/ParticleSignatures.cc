@@ -104,9 +104,6 @@ void ParticleSignatures() {
   Double_t yMax = 30.0;
 
   
-  /* -------------------------------------------------------
-     ------------------- PLACE CODE HERE -------------------
-     ------------------------------------------------------- */
 
   string infile_ZZ4e11 = "ZZ4e11.root";
   TFile *file = new TFile(infile_ZZ4e11.c_str());
@@ -117,6 +114,7 @@ void ParticleSignatures() {
   TFile *file = new TFile(infile_ZZ4e12.c_str());
   TH1D *hist_ZZ4e12 = (TH1D*)file->Get("demo/mass4e_8TeV_low")->Clone();
   hist_ZZ4e12->Scale((lumi_12 * xsec_ZZ4_12 * sf_ZZ) / nevt_ZZ4e_12);
+
 
   string infile_ZZ4mu11 = "ZZ4mu11.root";
   TFile *file = new TFile(infile_ZZ4mu11.c_str());
@@ -173,6 +171,11 @@ void ParticleSignatures() {
 
 
 
+
+
+
+
+
   TH1D *hist_ZZ4e = (TH1D*)hist_ZZ4e11->Clone();
   hist_ZZ4e->Add(hist_ZZ4e12);
   hist_ZZ4e->Add(hist_ZZ2xe11);
@@ -208,4 +211,117 @@ void ParticleSignatures() {
   hist_HZ ->Draw();
   */
   /* Plotting Histograms */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  string infile_HZZ11 = "HZZ11.root";
+  TFile *file = new TFile(infile_HZZ11.c_str());
+  TH1D *hist_HZZ11 = (TH1D*)file->Get("demo/mass4e_8TeV_low")->Clone();
+  hist_HZZ11->Scale((lumi_11 * xsec_HZZ_11) / nevt_HZZ_11);
+
+  string infile_HZZ12 = "HZZ12.root";
+  TFile *file = new TFile(infile_HZZ12.c_str());
+  TH1D *hist_HZZ12 = (TH1D*)file->Get("demo/mass4e_8TeV_low")->Clone();
+  hist_HZZ12->Scale((lumi_12 * xsec_HZZ_12) / nevt_HZZ_12);
+
+  TH1D * hist_HZZ = (TH1D*)hist_HZZ11->Clone();
+  hist_HZZ->Add(hist_HZZ12);
+
+>>>>>>> origin/SN_branch
 }
