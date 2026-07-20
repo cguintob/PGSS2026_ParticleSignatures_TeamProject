@@ -339,64 +339,7 @@ void ParticleSignatures() {
    hist_DY->Add(hist_DY5012);
   
 
-  TH1::SetDefaultSumw2(kTRUE);
-  gStyle->SetOptStat(0);
-
-  // Luminosities (pb^-1)
-  Double_t lumi_11 = 2330.0;   // 2011 (7 TeV)
-  Double_t lumi_12 = 11580.0;  // 2012 (8 TeV)
-
-  // MC cross sections for 2011 (pb)
-  Double_t xsec_ZZ4_11 = 0.067;
-  Double_t xsec_ZZ2mu2e_11 = 0.15;
-  Double_t xsec_HZZ_11 = 0.0057;
-  Double_t xsec_TTBar_11 = 177.31;
-  Double_t xsec_DY10_11 = 9507.0;
-  Double_t xsec_DY50_11 = 2475.0;
-
-  // MC cross sections for 2012 (pb)
-  Double_t xsec_ZZ4_12 = 0.077;
-  Double_t xsec_ZZ2mu2e_12 = 0.18;
-  Double_t xsec_HZZ_12 = 0.0065;
-  Double_t xsec_TTBar_12 = 200.0;
-  Double_t xsec_DY10_12 = 10.742;
-  Double_t xsec_DY50_12 = 2955.0;
-
-  // Scale factors
-  Double_t sf_ZZ = 1.386;
-  Double_t scalexsec_HZZ_11 = 0.0057;  // signal (scaled cross section)
-  Double_t scalexsec_HZZ_12 = 0.0065;  // signal (scaled cross section)
-  Double_t sf_TTBar_11 = 0.11;
-  Double_t sf_DY = 1.12;
-
-  /* You'll have to replace the following values with the total number of
-     events generated for the corresponding dataset. Once cmsRun finishes,
-     look at the end of the output for the dataset you chose and replace
-     the corresponding number of events with the value given there. */
   
-  // Number of MC events before selections (2011)
-  Int_t nevt_ZZ4e_11 = 1493308;
-  Int_t nevt_ZZ4mu_11 = 1447136;
-  Int_t nevt_ZZ2mu2e_11 = 1479879;
-  Int_t nevt_HZZ_11 = 299683;
-  Int_t nevt_TTBar_11 = 9771205;
-  Int_t nevt_DY10_11 = 39909640;
-  Int_t nevt_DY50_11 = 36408225;
-
-  // Number of MC events before selections (2011)
-  Int_t nevt_ZZ4e_12 = 1499093;
-  Int_t nevt_ZZ4mu_12 = 1499064;
-  Int_t nevt_ZZ2mu2e_12 = 1497445;
-  Int_t nevt_HZZ_12 = 299973;
-  Int_t nevt_TTBar_12 = 6423106;
-  Int_t nevt_DY10_12 = 6462290;
-  Int_t nevt_DY50_12 = 29426492;
-
-  // Title of the plot
-  string title = "#sqrt{s} = 7 TeV, L = 2.3 fb^{-1}, #sqrt{s} = 8 TeV, L = 11.6 fb^{-1}";
-  
-  // Maximum on the y-axis
-  Double_t yMax = 30.0;
 
 
   
@@ -866,7 +809,7 @@ void ParticleSignatures() {
 
 
   // Plotting the histogram
-  /*THStack *plot = new THStack("plot", "");
+  THStack *plot = new THStack("plot", "");
   plot->Add(hist_DY);
   plot->Add(hist_TTBar);
   plot->Add(hist_ZZ4);
@@ -945,7 +888,7 @@ void ParticleSignatures() {
 
   c1->SaveAs(outfile.c_str());
 
-  */
+  
 
 
 
