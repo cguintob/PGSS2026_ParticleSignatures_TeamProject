@@ -103,6 +103,7 @@ void ParticleSignatures() {
   // Maximum on the y-axis
   Double_t yMax = 30.0;
 
+
   
 
   string infile_ZZ4e11 = "ZZ4e11.root";
@@ -324,4 +325,331 @@ void ParticleSignatures() {
   hist_HZZ->Add(hist_HZZ12);
 
 >>>>>>> origin/SN_branch
+=======
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  // TTBar histogram
+  // 2011
+  string infile_TTBar11 = "TTBar11.root";
+  TFile * file = new TFile(infile_TTBar11.c_str());
+  TH1D * hist_TTBar11_4e = (TH1D*)file->Get("demo/mass4e_8TeV_low")->Clone();
+  TH1D * hist_TTBar11_4mu = (TH1D*)file->Get("demo/mass4mu_8TeV_low")->Clone();
+  TH1D * hist_TTBar11_2mu2e = (TH1D*)file->Get("demo/mass2mu2e_8TeV_low")->Clone();
+  hist_TTBar11_4e->Scale((lumi_11 * xsec_TTBar_11 * sf_TTBar_11) / nevt_TTBar_11);
+  hist_TTBar11_4mu->Scale((lumi_11 * xsec_TTBar_11 * sf_TTBar_11) / nevt_TTBar_11);
+  hist_TTBar11_2mu2e->Scale((lumi_11 * xsec_TTBar_11 * sf_TTBar_11) / nevt_TTBar_11);
+
+  TH1D * hist_TTBar11 = (TH1D*)hist_TTBar11_4e->Clone();
+  hist_TTBar11->Add(hist_TTBar11_4mu);
+  hist_TTBar11->Add(hist_TTBar11_2mu2e);
+
+  // 2012
+  string infile_TTBar12 = "TTBar12.root";
+  TFile * file = new TFile(infile_TTBar12.c_str());
+  TH1D * hist_TTBar12_4e = (TH1D*)file->Get("demo/mass4e_8TeV_low")->Clone();
+  TH1D * hist_TTBar12_4mu = (TH1D*)file->Get("demo/mass4mu_8TeV_low")->Clone();
+  TH1D * hist_TTBar12_2mu2e = (TH1D*)file->Get("demo/mass2mu2e_8TeV_low")->Clone();
+  hist_TTBar12_4e->Scale((lumi_12 * xsec_TTBar_12) / nevt_TTBar_12);
+  hist_TTBar12_4mu->Scale((lumi_12 * xsec_TTBar_12) / nevt_TTBar_12);
+  hist_TTBar12_2mu2e->Scale((lumi_12 * xsec_TTBar_12) / nevt_TTBar_12);
+
+  TH1D * hist_TTBar12 = (TH1D*)hist_TTBar12_4e->Clone();
+  hist_TTBar12->Add(hist_TTBar12_4mu);
+  hist_TTBar12->Add(hist_TTBar12_2mu2e);
+
+  TH1D * hist_TTBar = (TH1D*)hist_TTBar11->Clone();
+  hist_TTBar11->Add(hist_TTBar);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  // Plotting the histogram
+  /*THStack *plot = new THStack("plot", "");
+  plot->Add(hist_DY);
+  plot->Add(hist_TTBar);
+  plot->Add(hist_ZZ4);
+  plot->Add(hist_HZZ);
+
+  TLegend *legend = new TLegend(0.62, 0.65, 0.82, 0.88);
+  legend->SetFillColor(0);
+  legend->SetBorderSize(0);
+  legend->SetTextFont(42);
+  legend->SetTextSize(0.038);
+
+  legend->AddEntry(hist_data, "Data", "PE1");
+  legend->AddEntry(hist_DY, "Z/#gamma* + X", "f");
+  legend->AddEntry(hist_TTBar, "TTBar", "f");
+  legend->AddEntry(hist_ZZ4, "ZZ #rightarrow 4l", "f");
+  legend->AddEntry(hist_HZZ, "m_{H} = 125 GeV", "f");
+
+  TCanvas *c1 = new TCanvas("c1", "", 200, 10, 700, 700);
+  hist_data->Draw("PE1");
+  plot->Draw("hist");
+  hist_data->Draw("PE1 same");
+
+  plot->GetXaxis()->SetTitle("m_{4l} [GeV]");
+  plot->GetYaxis()->SetTitle("Events / 3 GeV");
+  plot->GetYaxis()->SetTitleOffset(1.2);
+  plot->SetMaximum(yMax);
+
+  TLatex *txt1 = new TLatex();
+  txt1->DrawTextNDC(0.15, 0.84, "CMS Open Data");
+  TLatex *txt2 = new TLatex();
+  txt2->SetTextSize(0.03);
+  txt2->SetNDC();
+  txt2->SetTextFont(42);
+  txt2->DrawLatex(0.14, 0.91, title.c_str());
+
+  // Peak fit and statistics
+  TF1 *fit = new TF1("fit", "[0] * exp(-0.5*((x - [1])/[2])^2) + [3]*exp(-x/[4])", 110, 150);
+  fit->SetParameters(10, 125, 2, 5, 50);
+  fit->SetParNames("num_signal_events", "higgs_mass", "peak_width", "num_bkg_events", "decay_constant");
+  fit->SetParLimits(0, 0, 1000);
+  fit->SetParLimits(2, 0.1, 20);
+  fit->SetParLimits(3, 0, 1000);
+  fit->SetParLimits(4, 1, 500);
+  hist_data->Fit(fit, "R0");
+
+  Double_t num_signal_events = fit->GetParameter(0);
+  Double_t higgs_mass = fit->GetParameter(1);
+  Double_t peak_width = fit->GetParameter(2);
+  Double_t num_bkg_events = fit->GetParameter(3);
+  Double_t decay_constant = fit->GetParameter(4);
+
+  TF1 *bkg = new TF1("bkg", "[0]*exp(-x/[1])", higgs_mass - (2*peak_width), higgs_mass + (2*peak_width));
+  bkg->SetParameters(num_bkg_events, decay_constant);
+  Double_t B = bkg->Integral(higgs_mass - (2*peak_width), higgs_mass + (2*peak_width));
+  Double_t significance = (B > 0) ? (num_signal_events/sqrt(B)) : 0;
+
+  cout << fixed << setprecision(2);
+  cout << "Measured Higgs Mass: " << higgs_mass << " +/- " << fit->GetParError(1) << " GeV" << endl;
+  cout << "Signal Width: " << peak_width << " +/- " << fit->GetParError(2) << " GeV" << endl;
+  cout << "Signal Yield: " << num_signal_events << " +/- " << fit->GetParError(0) << " Events" << endl;
+  cout << "Significance (S/sqrtB): " << significance << " sigma" << endl;
+  cout << "PDG Higgs Mass: 125.25 GeV" << endl;
+  cout << "Percent Error: " << ((higgs_mass - 125.25)/125.25)*100 << "%" << endl;
+
+  fit->SetLineColor(kBlue);
+  fit->SetLineWidth(2);
+  fit->Draw("same");
+
+  bkg->SetLineColor(kBlue);
+  bkg->SetLineStyle(2);
+  bkg->Draw("same");
+
+  legend->AddEntry(fit, "Signal Fit", "l");
+  legend->AddEntry(bkg, "Bkg Fit", "l");
+  legend->Draw();
+
+  c1->SaveAs(outfile.c_str());
+
+  */
+
 }
