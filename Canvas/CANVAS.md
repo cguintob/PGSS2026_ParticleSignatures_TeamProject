@@ -143,15 +143,52 @@ Become familiar with CMSSW and cmsRun
 [List of Datasets for Processing](https://opendata.cern.ch/record/5500/files/List_indexfile.txt)
 
 #### Thursday, July 9
-Begin writing macro
+Troubleshooting and starting to write macro
 
 ***
 ### Week 4
 #### Monday, July 13
-Finish writing macro
+Continue writing macro
 
 #### Thursday, July 16
+Demonstration of plotting histograms in ROOT/C++
+
+[Plotting ROOT Files in C++](</courses/54027/files/14556103?wrap=1> "Plotting ROOT Files in C++.pdf")
 
 ***
 ### Week 5
 Symposium Preparation
+
+#### Monday, July 20
+Finishing touches on macro and understanding fitting and background estimation
+
+[Background Significance](</courses/54027/files/14556102?wrap=1> "Background Significance.pdf")
+
+Begin making presentation and writing paper
+
+#### Tuesday, July 21
+Finish presentation and give "stumble-through" run<br>
+Sign up for practice space!
+
+Continue writing paper
+
+#### Wednesday, July 22
+Finalize presentation, give more practice runs<br>
+Sign up for practice space!
+
+Continue writing paper
+
+#### Thursday, July 23
+Presentation day!
+
+Upload slides to [this](https://drive.google.com/drive/folders/1A3VzXOKj1hMJY9AjOIlnhueLo1ft6kc3) Google Dive link **BY NOON**
+
+Continue writing paper
+
+#### Friday, July 24
+Finalize paper
+
+Upload paper to [this](https://drive.google.com/drive/folders/1xIGlY2aawse8jifWC8h_cDDyTaPBi6YO) Google Drive link
+
+**Celebrate!**
+
